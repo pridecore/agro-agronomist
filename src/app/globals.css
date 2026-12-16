@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  background-color: #07080b;
+  color: #eef0f6;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
